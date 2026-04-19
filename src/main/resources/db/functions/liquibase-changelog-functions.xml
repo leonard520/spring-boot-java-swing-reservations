@@ -4,7 +4,7 @@
         xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
    https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.4.xsd">
 
-    <changeSet id="log_client_data_changed_function" author="Daniel Michalski">
+    <changeSet id="log_client_data_changed_function" author="Daniel Michalski" dbms="postgresql">
         <comment>Log client data changed function</comment>
 
         <createProcedure>
@@ -26,7 +26,7 @@
         </rollback>
     </changeSet>
 
-    <changeSet id="log_address_changed_function" author="Daniel Michalski">
+    <changeSet id="log_address_changed_function" author="Daniel Michalski" dbms="postgresql">
         <comment>Log address changed function</comment>
 
         <createProcedure>
@@ -48,7 +48,7 @@
         </rollback>
     </changeSet>
 
-    <changeSet id="changing_client_data_trigger" author="Daniel Michalski">
+    <changeSet id="changing_client_data_trigger" author="Daniel Michalski" dbms="postgresql">
         <comment>Changing client data trigger</comment>
 
         <sql>
@@ -64,7 +64,7 @@
         </rollback>
     </changeSet>
 
-    <changeSet id="changing_address_trigger" author="Daniel Michalski">
+    <changeSet id="changing_address_trigger" author="Daniel Michalski" dbms="postgresql">
         <comment>Changing_ ss trigger</comment>
 
         <sql>
