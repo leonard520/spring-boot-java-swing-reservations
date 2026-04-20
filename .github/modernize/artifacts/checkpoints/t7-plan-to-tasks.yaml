@@ -1,0 +1,143 @@
+# Plan-to-Tasks Traceability: Plan Item → Task IDs
+# Generated: 2026-04-19
+# Source: t7-teamlead-plan.md
+
+plan_items:
+  # Phase 1: Backend Foundation
+  - id: "1.1"
+    description: Add web/validation/springdoc dependencies
+    tasks: [T001]
+  - id: "1.2"
+    description: Web profile + headless config
+    tasks: [T002]
+  - id: "1.3"
+    description: GlobalExceptionHandler + ErrorResponse
+    tasks: [T003]
+  - id: "1.4"
+    description: WebConfig CORS
+    tasks: [T004]
+  - id: "1.5"
+    description: Jackson date config + DateConverter
+    tasks: [T005]
+
+  # Phase 2: Angular Scaffold
+  - id: "2.1"
+    description: Angular CLI project + Material
+    tasks: [T007]
+  - id: "2.2"
+    description: tsconfig strict + proxy + environments
+    tasks: [T008]
+  - id: "2.3"
+    description: AppComponent shell (toolbar + sidenav)
+    tasks: [T009]
+  - id: "2.4"
+    description: App routes + HomeComponent
+    tasks: [T010]
+  - id: "2.5"
+    description: FormsHub + ReportsHub + sub-routes
+    tasks: [T011]
+  - id: "2.6"
+    description: Shared components (confirm-dialog, validation-errors, date-pipe)
+    tasks: [T012, T013, T014]
+  - id: "2.7"
+    description: ApiErrorInterceptor
+    tasks: [T015]
+
+  # Phase 3: Lookup Data Modules
+  - id: "3.1"
+    description: Address module (backend + frontend)
+    tasks: [T017, T018, T019]
+  - id: "3.2"
+    description: Reservation Status module
+    tasks: [T020, T021, T022]
+  - id: "3.3"
+    description: Payment Method module
+    tasks: [T023, T024, T025]
+  - id: "3.4"
+    description: Room Status module
+    tasks: [T026, T027, T028]
+  - id: "3.5"
+    description: Room Type module
+    tasks: [T029, T030, T031]
+
+  # Phase 4: Client Module
+  - id: "4.1"
+    description: Client backend (controller + DTOs + FK mapping)
+    tasks: [T032, T033]
+  - id: "4.2"
+    description: Client frontend (list + form-dialog + address dropdown)
+    tasks: [T034]
+
+  # Phase 5: Payment Module
+  - id: "5.1"
+    description: Payment backend (controller + DTOs + date handling)
+    tasks: [T035, T036]
+  - id: "5.2"
+    description: Payment frontend (list + form-dialog + date picker)
+    tasks: [T037]
+
+  # Phase 6: Room Module
+  - id: "6.1"
+    description: Room backend (controller + DTOs)
+    tasks: [T038, T039]
+  - id: "6.2"
+    description: Room frontend (list + form-dialog + status dropdown)
+    tasks: [T040]
+
+  # Phase 7: Complex Modules
+  - id: "7.1"
+    description: Reservation backend (3 FKs + auto-date + cross-field validation)
+    tasks: [T041, T042]
+  - id: "7.2"
+    description: Reservation frontend (3 dropdowns + 2 datepickers + cross-field)
+    tasks: [T043]
+  - id: "7.3"
+    description: Rate backend (2 FKs)
+    tasks: [T044, T045]
+  - id: "7.4"
+    description: Rate frontend (2 dropdowns + rate)
+    tasks: [T046]
+  - id: "7.5"
+    description: Room×Reservation backend (composite key)
+    tasks: [T047, T048]
+  - id: "7.6"
+    description: Room×Reservation frontend (corrected columns)
+    tasks: [T049]
+
+  # Phase 8: Reports
+  - id: "8.1"
+    description: Reports backend (3 endpoints)
+    tasks: [T050, T051]
+  - id: "8.2"
+    description: Reports frontend (3 read-only components)
+    tasks: [T052, T053, T054]
+
+  # Phase 9: E2E + Polish
+  - id: "9.1"
+    description: Playwright setup
+    tasks: [T055]
+  - id: "9.2"
+    description: Navigation E2E tests
+    tasks: [T056]
+  - id: "9.3"
+    description: CRUD lifecycle E2E tests
+    tasks: [T057, T058]
+  - id: "9.4"
+    description: Validation E2E tests
+    tasks: [T059]
+  - id: "9.5"
+    description: Reports E2E tests
+    tasks: [T060]
+  - id: "9.6"
+    description: Full workflow E2E test
+    tasks: [T061]
+  - id: "9.7"
+    description: RoomXReservation validator bug fix
+    tasks: [T062]
+
+summary:
+  total_plan_items: 35
+  total_tasks: 62
+  items_with_tasks: 35
+  items_without_tasks: 0
+  coverage_percentage: 100

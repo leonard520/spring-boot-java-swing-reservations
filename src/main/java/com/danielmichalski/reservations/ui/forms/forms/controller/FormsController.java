@@ -14,9 +14,11 @@ import com.danielmichalski.reservations.ui.forms.roomtype.controller.RoomTypeCon
 import com.danielmichalski.reservations.ui.forms.roomxreservation.controller.RoomXReservationController;
 import com.danielmichalski.reservations.ui.shared.controller.AbstractFrameController;
 import lombok.AllArgsConstructor;
+import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Controller;
 
 @Controller
+@Profile("!web")
 @AllArgsConstructor
 public class FormsController extends AbstractFrameController {
 

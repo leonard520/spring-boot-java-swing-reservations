@@ -14,3 +14,13 @@ spring:
   liquibase:
     change-log: 'classpath:db/liquibase-changelog-master.xml'
     contexts: 'test-data'
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    date-format: "yyyy-MM-dd"
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html

@@ -1,0 +1,45 @@
+<mat-sidenav-container class="app-container">
+  <mat-sidenav #sidenav
+               [mode]="isMobile ? 'over' : 'side'"
+               [opened]="!isMobile"
+               class="app-sidenav">
+    <div class="sidenav-header">
+      <a routerLink="/" class="logo-link" (click)="onNavClick()">
+        <mat-icon>hotel</mat-icon>
+        <span>Reservations</span>
+      </a>
+    </div>
+
+    @for (group of navGroups; track group.header) {
+      <div class="nav-group">
+        <div class="nav-group-header">{{ group.header }}</div>
+        <mat-nav-list>
+          @for (item of group.items; track item.route) {
+            <a mat-list-item
+               [routerLink]="item.route"
+               routerLinkActive="active-link"
+               (click)="onNavClick()">
+              <mat-icon matListItemIcon>{{ item.icon }}</mat-icon>
+              <span matListItemTitle>{{ item.label }}</span>
+            </a>
+          }
+        </mat-nav-list>
+      </div>
+    }
+  </mat-sidenav>
+
+  <mat-sidenav-content class="app-content">
+    <mat-toolbar color="primary" class="app-toolbar">
+      @if (isMobile) {
+        <button mat-icon-button (click)="sidenav.toggle()" aria-label="Toggle navigation">
+          <mat-icon>menu</mat-icon>
+        </button>
+      }
+      <span>Hotel Reservations</span>
+    </mat-toolbar>
+
+    <main class="page-container">
+      <router-outlet></router-outlet>
+    </main>
+  </mat-sidenav-content>
+</mat-sidenav-container>

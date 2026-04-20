@@ -6,9 +6,11 @@ import com.danielmichalski.reservations.ui.reports.reports.view.ReportsFrame;
 import com.danielmichalski.reservations.ui.reports.roomstatuses.controller.RoomStatusReportController;
 import com.danielmichalski.reservations.ui.shared.controller.AbstractFrameController;
 import lombok.AllArgsConstructor;
+import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Controller;
 
 @Controller
+@Profile("!web")
 @AllArgsConstructor
 public class ReportsController extends AbstractFrameController {
 

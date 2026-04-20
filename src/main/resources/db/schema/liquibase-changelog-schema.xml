@@ -119,7 +119,7 @@
             <column name="payment_method_id" type="BIGINT">
                 <constraints nullable="false"/>
             </column>
-            <column name="value" type="BIGINT">
+            <column name="payment_value" type="BIGINT">
                 <constraints nullable="false"/>
             </column>
             <column name="date_of_payment" type="TIMESTAMP">

@@ -21,6 +21,7 @@ import com.danielmichalski.reservations.util.constant.ConstMessagesEN;
 import com.danielmichalski.reservations.util.notification.Notifications;
 import jakarta.annotation.PostConstruct;
 import lombok.AllArgsConstructor;
+import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Controller;
 
 import javax.swing.JOptionPane;
@@ -29,6 +30,7 @@ import java.util.List;
 import java.util.Optional;
 
 @Controller
+@Profile("!web")
 @AllArgsConstructor
 public class RoomXReservationController extends AbstractFrameController {
 

@@ -5,9 +5,11 @@ import com.danielmichalski.reservations.ui.mainmenu.view.MainMenuFrame;
 import com.danielmichalski.reservations.ui.reports.reports.controller.ReportsController;
 import com.danielmichalski.reservations.ui.shared.controller.AbstractFrameController;
 import lombok.AllArgsConstructor;
+import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Controller;
 
 @Controller
+@Profile("!web")
 @AllArgsConstructor
 public class MainMenuController extends AbstractFrameController {
 

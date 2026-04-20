@@ -6,11 +6,13 @@ import com.danielmichalski.reservations.ui.reports.payments.model.PaymentReportM
 import com.danielmichalski.reservations.ui.reports.payments.view.PaymentReportTableFrame;
 import com.danielmichalski.reservations.ui.shared.controller.AbstractFrameController;
 import lombok.AllArgsConstructor;
+import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Controller;
 
 import java.util.List;
 
 @Controller
+@Profile("!web")
 @AllArgsConstructor
 public class PaymentReportController extends AbstractFrameController {
 

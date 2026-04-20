@@ -1,6 +1,7 @@
 package com.danielmichalski.reservations.domain.payment.entity;
 
 import com.danielmichalski.reservations.commons.entity.BaseEntity;
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
@@ -22,6 +23,7 @@ public class PaymentEntity extends BaseEntity {
     @JoinColumn(name = "payment_method_id")
     private PaymentMethodEntity paymentMethod;
 
+    @Column(name = "payment_value")
     private Long value;
 
     private Date dateOfPayment;

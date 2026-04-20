@@ -1,0 +1,290 @@
+# Spec-to-Plan Traceability: REQ-XXX → Plan Items
+# Generated: 2026-04-19
+# Source: t3-pm-spec.md (56 requirements) → t7-teamlead-plan.md
+
+requirements:
+  - id: REQ-001
+    description: Main landing page with nav to Forms/Reports
+    plan_items: [2.3, 2.4]
+    covered: true
+
+  - id: REQ-002
+    description: Forms hub page listing 11 data management links
+    plan_items: [2.3, 2.5]
+    covered: true
+
+  - id: REQ-003
+    description: Reports hub page listing 3 report links
+    plan_items: [2.3, 2.5]
+    covered: true
+
+  - id: REQ-004
+    description: Address table display
+    plan_items: [3.1]
+    covered: true
+
+  - id: REQ-005
+    description: Address add form
+    plan_items: [3.1]
+    covered: true
+
+  - id: REQ-006
+    description: Address validation (all fields non-empty)
+    plan_items: [3.1]
+    covered: true
+
+  - id: REQ-007
+    description: Address remove
+    plan_items: [3.1]
+    covered: true
+
+  - id: REQ-008
+    description: Client table display
+    plan_items: [4.1, 4.2]
+    covered: true
+
+  - id: REQ-009
+    description: Client add with address dropdown
+    plan_items: [4.1, 4.2]
+    covered: true
+
+  - id: REQ-010
+    description: Client validation (PESEL 11 chars)
+    plan_items: [4.1, 4.2]
+    covered: true
+
+  - id: REQ-011
+    description: Client remove
+    plan_items: [4.1, 4.2]
+    covered: true
+
+  - id: REQ-012
+    description: Reservation Status table
+    plan_items: [3.2]
+    covered: true
+
+  - id: REQ-013
+    description: Reservation Status add
+    plan_items: [3.2]
+    covered: true
+
+  - id: REQ-014
+    description: Reservation Status validation
+    plan_items: [3.2]
+    covered: true
+
+  - id: REQ-015
+    description: Reservation Status remove
+    plan_items: [3.2]
+    covered: true
+
+  - id: REQ-016
+    description: Payment Method table
+    plan_items: [3.3]
+    covered: true
+
+  - id: REQ-017
+    description: Payment Method add
+    plan_items: [3.3]
+    covered: true
+
+  - id: REQ-018
+    description: Payment Method validation
+    plan_items: [3.3]
+    covered: true
+
+  - id: REQ-019
+    description: Payment Method remove
+    plan_items: [3.3]
+    covered: true
+
+  - id: REQ-020
+    description: Payment table (formatted date)
+    plan_items: [5.1, 5.2]
+    covered: true
+
+  - id: REQ-021
+    description: Payment add (dropdown + date picker)
+    plan_items: [5.1, 5.2]
+    covered: true
+
+  - id: REQ-022
+    description: Payment validation (value > 0, date required)
+    plan_items: [5.1, 5.2]
+    covered: true
+
+  - id: REQ-023
+    description: Payment remove
+    plan_items: [5.1, 5.2]
+    covered: true
+
+  - id: REQ-024
+    description: Reservation table (7 columns)
+    plan_items: [7.1, 7.2]
+    covered: true
+
+  - id: REQ-025
+    description: Reservation add (3 dropdowns + 2 date pickers)
+    plan_items: [7.1, 7.2]
+    covered: true
+
+  - id: REQ-026
+    description: Reservation Date auto-set to current date
+    plan_items: [7.1]
+    covered: true
+
+  - id: REQ-027
+    description: Reservation validation (cross-field dates, amount > 0)
+    plan_items: [7.1, 7.2]
+    covered: true
+
+  - id: REQ-028
+    description: Reservation remove
+    plan_items: [7.1, 7.2]
+    covered: true
+
+  - id: REQ-029
+    description: Room Status table
+    plan_items: [3.4]
+    covered: true
+
+  - id: REQ-030
+    description: Room Status add (2 fields)
+    plan_items: [3.4]
+    covered: true
+
+  - id: REQ-031
+    description: Room Status validation
+    plan_items: [3.4]
+    covered: true
+
+  - id: REQ-032
+    description: Room Status remove
+    plan_items: [3.4]
+    covered: true
+
+  - id: REQ-033
+    description: Room Type table
+    plan_items: [3.5]
+    covered: true
+
+  - id: REQ-034
+    description: Room Type add (text + multiplier 1-10)
+    plan_items: [3.5]
+    covered: true
+
+  - id: REQ-035
+    description: Room Type validation (multiplier > 0)
+    plan_items: [3.5]
+    covered: true
+
+  - id: REQ-036
+    description: Room Type remove
+    plan_items: [3.5]
+    covered: true
+
+  - id: REQ-037
+    description: Room table
+    plan_items: [6.1, 6.2]
+    covered: true
+
+  - id: REQ-038
+    description: Room add (dropdown + number 1-5)
+    plan_items: [6.1, 6.2]
+    covered: true
+
+  - id: REQ-039
+    description: Room validation (status, people > 0, description)
+    plan_items: [6.1, 6.2]
+    covered: true
+
+  - id: REQ-040
+    description: Room remove
+    plan_items: [6.1, 6.2]
+    covered: true
+
+  - id: REQ-041
+    description: Rate table
+    plan_items: [7.3, 7.4]
+    covered: true
+
+  - id: REQ-042
+    description: Rate add (2 dropdowns + rate)
+    plan_items: [7.3, 7.4]
+    covered: true
+
+  - id: REQ-043
+    description: Rate validation (both selected, rate > 0)
+    plan_items: [7.3, 7.4]
+    covered: true
+
+  - id: REQ-044
+    description: Rate remove
+    plan_items: [7.3, 7.4]
+    covered: true
+
+  - id: REQ-045
+    description: Room×Reservation table
+    plan_items: [7.5, 7.6]
+    covered: true
+
+  - id: REQ-046
+    description: Room×Reservation add (2 dropdowns + price)
+    plan_items: [7.5, 7.6]
+    covered: true
+
+  - id: REQ-047
+    description: Room×Reservation validation (price > 0)
+    plan_items: [7.5, 7.6, 9.7]
+    covered: true
+
+  - id: REQ-048
+    description: Room×Reservation remove
+    plan_items: [7.5, 7.6]
+    covered: true
+
+  - id: REQ-049
+    description: Client Reservations report (>=3 filter)
+    plan_items: [8.1, 8.2]
+    covered: true
+
+  - id: REQ-050
+    description: Payment Methods report (counts)
+    plan_items: [8.1, 8.2]
+    covered: true
+
+  - id: REQ-051
+    description: Room Statuses report (counts)
+    plan_items: [8.1, 8.2]
+    covered: true
+
+  - id: REQ-052
+    description: Validation errors displayed with clear messages
+    plan_items: [1.3, 2.6, 2.7]
+    covered: true
+
+  - id: REQ-053
+    description: Consistent date formatting
+    plan_items: [1.5, 2.6]
+    covered: true
+
+  - id: REQ-054
+    description: Dropdowns populated from live data
+    plan_items: [4.2, 5.2, 6.2, 7.2, 7.4, 7.6]
+    covered: true
+
+  - id: REQ-055
+    description: Table refresh after add/remove
+    plan_items: [2.6]
+    covered: true
+
+  - id: REQ-056
+    description: Application accessible via web browser
+    plan_items: [1.1, 1.2, 2.1, 2.2]
+    covered: true
+
+summary:
+  total_requirements: 56
+  covered: 56
+  uncovered: 0
+  coverage_percentage: 100
